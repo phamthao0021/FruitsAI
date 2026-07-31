@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+
+ultralytics
+
+opencv-python-headless
+
+numpy
+pillow
+
+PyYAML
+psutil
+requests
+
+scipy

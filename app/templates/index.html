@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>FruitsAI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="/static/images/Cardmoi_PLT_Trang.png" alt="Logo" width="70" height="60"
+                    class="me-2 rounded-circle">FruitAI
+            </a>
+
+            <span class="navbar-text text-white">
+                AI Fruit Recognition System
+            </span>
+
+        </div>
+    </nav>
+
+    <!-- ================= HEADER ================= -->
+    <main>
+        <section class="py-5 bg-light">
+
+            <div class="container text-center">
+
+                <h1 class="fw-bold">
+                    Nhận diện các loại táo bằng AI
+                </h1>
+
+                <p class="text-muted">
+
+                    Tải ảnh lên để AI phát hiện và phân loại các loại táo.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ================= MAIN ================= -->
+
+        <div class="container my-5">
+
+    <div class="row g-4">
+
+        <!-- ================= LEFT ================= -->
+
+        <div class="col-lg-8">
+
+            <div class="card shadow">
+
+                <div class="card-header bg-success text-white">
+
+                    <h5 class="mb-0">
+                        <i class="bi bi-image"></i>
+                        Ảnh nhận diện
+                    </h5>
+
+                </div>
+
+                <div class="card-body">
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        class="form-control"
+                        accept="image/*">
+
+                    <div class="text-center mt-4">
+
+                        <img
+
+                            id="preview"
+
+                            src=""
+
+                            class="img-fluid border rounded"
+
+                            style="
+                                display:none;
+                                width:100%;
+                                max-height:600px;
+                                object-fit:contain;
+                            ">
+
+                    </div>
+
+                    <div class="d-grid mt-4">
+
+                        <button
+                            id="predictBtn"
+                            class="btn btn-success btn-lg"
+                            disabled>
+
+                            <i class="bi bi-search"></i>
+
+                            Nhận diện
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= RIGHT ================= -->
+
+        <div class="col-lg-4">
+
+            <div class="card shadow h-100">
+
+                <div class="card-header bg-primary text-white">
+
+                    <h5 class="mb-0">
+
+                        <i class="bi bi-cpu"></i>
+
+                        Kết quả AI
+
+                    </h5>
+
+                </div>
+
+                <div class="card-body">
+
+                    <!-- Loading -->
+
+                    <div
+                        id="loading"
+                        class="text-center"
+                        style="display:none;">
+
+                        <div
+                            class="spinner-border text-primary">
+                        </div>
+
+                        <p class="mt-3">
+
+                            Đang nhận diện...
+
+                        </p>
+
+                    </div>
+
+                    <!-- Result -->
+
+                    <div
+                        id="resultArea"
+                        style="display:none;">
+
+                        <div class="alert alert-success">
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            <strong>
+
+                                Nhận diện thành công
+
+                            </strong>
+
+                        </div>
+
+                        <table class="table table-sm">
+
+                            <tr>
+
+                                <th>Model</th>
+
+                                <td>YOLO11</td>
+
+                            </tr>
+
+                            <tr>
+
+                                <th>Số lượng</th>
+
+                                <td>
+
+                                    <span id="totalObject">
+
+                                        0
+
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <tr>
+
+                                <th>Thời gian</th>
+
+                                <td>
+
+                                    <span id="time">
+
+                                        0
+
+                                    </span>
+
+                                    ms
+
+                                </td>
+
+                            </tr>
+
+                        </table>
+
+                        <hr>
+
+                        <h6 class="fw-bold">
+
+                            Các đối tượng phát hiện
+
+                        </h6>
+
+                        <div
+
+                            id="detectionList"
+
+                            style="
+                                max-height:420px;
+                                overflow-y:auto;
+                            ">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-dark text-white py-3 mt-5">
+
+        <div class="container text-center">
+
+            FruitAI © 2026
+
+            <br>
+
+            <small>
+
+                YOLO11 • FastAPI • Bootstrap 5
+
+            </small>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="/static/app.js"></script>
+
+</body>
+
+</html>

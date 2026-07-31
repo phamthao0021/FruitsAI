@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Git
+.git
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual env
+venv/
+.venv/
+
+# Upload
+app/uploads/
+
+# Dataset
+dataset/
+datasets/
+train/
+valid/
+test/
+runs/
+
+# Notebook
+*.ipynb
+
+# Cache
+.cache/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+logs/
+
+# Model huấn luyện cũ
+*.pt.old

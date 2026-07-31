@@ -1,0 +1,142 @@
+/* ==========================
+   FruitAI
+   style.css
+========================== */
+
+body {
+    background: #f5f7fa;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+/* Card */
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+/* Preview */
+
+#preview {
+
+    width: 100%;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .15);
+
+}
+
+/* Button */
+
+.btn {
+
+    border-radius: 10px;
+
+}
+
+/* Result */
+
+#fruitName {
+
+    font-size: 40px;
+
+    text-align: center;
+
+}
+
+#confidence {
+
+    font-size: 20px;
+
+    color: #198754;
+
+    font-weight: bold;
+
+}
+
+#time {
+
+    color: #0d6efd;
+
+    font-weight: bold;
+
+}
+
+/* Top5 */
+
+.list-group-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 15px;
+
+}
+
+/* Loading */
+
+#loading {
+
+    padding: 60px 0;
+
+}
+
+/* Footer */
+
+footer {
+
+    margin-top: 80px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .card {
+
+        margin-bottom: 25px;
+
+    }
+
+    #fruitName {
+
+        font-size: 32px;
+
+    }
+
+}
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
